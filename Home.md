@@ -1,1 +1,1 @@
-Welcome to the FHSTwitterEngine wiki!
+Please refer to the readme for now.
