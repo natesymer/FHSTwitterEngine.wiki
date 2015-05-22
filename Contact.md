@@ -1,3 +1,5 @@
+Ask a question (open an issue): https://github.com/fhsjaagshs/FHSTwitterEngine/issues
+
 # Nate
 - Twitter: [@natesymer](https://twitter.com/natesymer) 
 - Email: [nate@natesymer.com](nate@natesymer.com)
