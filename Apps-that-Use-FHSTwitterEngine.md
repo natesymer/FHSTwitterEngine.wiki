@@ -1,1 +1,0 @@
-If you use FHSTwitterEngine in an app you're writing, [let me know](Contact)!! I want to see what crazy stuff you do with it.
